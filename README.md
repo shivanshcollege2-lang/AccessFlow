@@ -1,4 +1,4 @@
-# AccessFlow — Campus Access Management and Attendance System
+# AccessFlow — Anti-Proxy QR Gate Security & Automated Attendance Portal
 
 AccessFlow is a full-stack campus access management system designed to digitize student entry and exit processes, improve gate-level security, and automate attendance tracking.
 
